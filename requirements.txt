@@ -1,0 +1,6 @@
+yfinance
+pandas
+numpy
+hmmlearn
+scikit-learn
+matplotlib
